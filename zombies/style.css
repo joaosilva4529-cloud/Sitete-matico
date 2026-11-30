@@ -1,0 +1,312 @@
+/* Reset e variáveis */
+:root {
+    --bg-noite-1: #0b1021;
+    --bg-noite-2: #151b36;
+    --bg-card-zumbi: #1f1933;
+    --bg-card-zumbi-hover: #292145;
+    --borda-zumbi: #4a3a7a;
+    --bg-card-piscina: #122838;
+    --bg-card-piscina-hover: #18354a;
+    --borda-piscina: #2b688a;
+    --texto-principal: #f4f7fb;
+    --texto-secundario: #c2c8e0;
+    --verde-grama: #4caf50;
+    --verde-grama-escuro: #2e7d32;
+    --roxo-zumbi: #7e57c2;
+    --roxo-zumbi-escuro: #512da8;
+    --amarelo-sol: #ffd54f;
+    --azul-piscina: #4fc3f7;
+    --vermelho-alerta: #ff7043;
+    --sombra: 0 10px 24px rgba(0, 0, 0, 0.42);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.tema-noite {
+    font-family: "Trebuchet MS", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(circle at top, #231942 0%, var(--bg-noite-2) 48%, var(--bg-noite-1) 100%);
+    color: var(--texto-principal);
+    min-height: 100vh;
+    line-height: 1.5;
+    padding: 24px 16px 52px;
+}
+
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho e navegação */
+.cabecalho {
+    text-align: center;
+    background: rgba(19, 16, 38, 0.88);
+    border: 1px solid var(--borda-zumbi);
+    border-radius: 18px;
+    padding: 24px 20px;
+    margin-bottom: 32px;
+    box-shadow: var(--sombra);
+}
+
+.barra-navegacao {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.btn-pvz {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.14);
+    transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-pvz:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+}
+
+.btn-voltar {
+    background: linear-gradient(180deg, #455a64, #263238);
+    border-bottom: 4px solid #172024;
+}
+
+.btn-planta {
+    background: linear-gradient(180deg, var(--verde-grama), var(--verde-grama-escuro));
+    border-bottom: 4px solid #1b5e20;
+}
+
+.btn-stats {
+    background: linear-gradient(180deg, #fbc02d, #e65100);
+    border-bottom: 4px solid #bf360c;
+    color: #1a1a1a;
+}
+
+.titulo-principal {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 800;
+    color: #ce93d8;
+    text-shadow: 0 3px 12px rgba(126, 87, 194, 0.35);
+    margin-bottom: 14px;
+}
+
+.banner-gif {
+    display: block;
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    margin: 0 auto 18px;
+    border-radius: 16px;
+    border: 3px solid var(--roxo-zumbi);
+    box-shadow: 0 6px 18px rgba(126, 87, 194, 0.3);
+    background: #141026;
+}
+
+/* Atalhos rápidos de ambiente */
+.atalhos-ambiente {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.badge-ambiente {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.92rem;
+    padding: 8px 16px;
+    border-radius: 999px;
+    transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.badge-ambiente:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+
+.badge-dia {
+    background: rgba(255, 213, 79, 0.16);
+    color: var(--amarelo-sol);
+    border: 1px solid rgba(255, 213, 79, 0.5);
+}
+
+.badge-noite {
+    background: rgba(126, 87, 194, 0.22);
+    color: #d1c4e9;
+    border: 1px solid rgba(149, 117, 205, 0.55);
+}
+
+.badge-piscina {
+    background: rgba(79, 195, 247, 0.18);
+    color: var(--azul-piscina);
+    border: 1px solid rgba(79, 195, 247, 0.5);
+}
+
+/* Seções de ambiente */
+.secao-ambiente {
+    background: rgba(24, 20, 46, 0.82);
+    border: 1px solid var(--borda-zumbi);
+    border-radius: 20px;
+    padding: 24px 20px;
+    margin-bottom: 32px;
+    box-shadow: var(--sombra);
+}
+
+.bloco-noite {
+    background: linear-gradient(180deg, rgba(16, 18, 42, 0.92) 0%, rgba(10, 12, 28, 0.96) 100%);
+    border-color: #39498a;
+}
+
+.bloco-piscina {
+    background: linear-gradient(180deg, rgba(14, 41, 61, 0.9) 0%, rgba(9, 25, 38, 0.96) 100%);
+    border-color: var(--borda-piscina);
+}
+
+.titulo-secao {
+    font-size: 1.5rem;
+    font-weight: 800;
+    padding-bottom: 12px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+}
+
+.secao-dia {
+    color: var(--amarelo-sol);
+}
+
+.secao-noite {
+    color: #b39ddb;
+}
+
+.secao-piscina {
+    color: var(--azul-piscina);
+}
+
+/* Grade de zumbis */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Card de zumbi */
+.card-zumbi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(180deg, var(--bg-card-zumbi) 0%, #141024 100%);
+    border: 1px solid var(--borda-zumbi);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.card-zumbi:hover {
+    transform: translateY(-4px);
+    border-color: #ce93d8;
+    background: linear-gradient(180deg, var(--bg-card-zumbi-hover) 0%, #1a1530 100%);
+}
+
+/* Cards dentro da seção piscina */
+.bloco-piscina .card-zumbi {
+    background: linear-gradient(180deg, var(--bg-card-piscina) 0%, #0d1e2b 100%);
+    border-color: var(--borda-piscina);
+}
+
+.bloco-piscina .card-zumbi:hover {
+    border-color: var(--azul-piscina);
+    background: linear-gradient(180deg, var(--bg-card-piscina-hover) 0%, #112738 100%);
+}
+
+/* Topo de resistência e velocidade */
+.topo-zumbi {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.tag-resistencia,
+.tag-velocidade {
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.tag-resistencia {
+    background: rgba(255, 112, 67, 0.16);
+    color: #ffab91;
+    border: 1px solid rgba(255, 112, 67, 0.45);
+}
+
+.tag-velocidade {
+    background: rgba(179, 157, 219, 0.18);
+    color: #ede7f6;
+    border: 1px solid rgba(179, 157, 219, 0.45);
+}
+
+.card-zumbi img {
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.28);
+    border-radius: 14px;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+.card-zumbi h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.card-zumbi p {
+    font-size: 0.9rem;
+    color: var(--texto-secundario);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    body.tema-noite {
+        padding: 14px 10px 36px;
+    }
+
+    .cabecalho,
+    .secao-ambiente {
+        padding: 18px 14px;
+    }
+
+    .btn-pvz {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
+}

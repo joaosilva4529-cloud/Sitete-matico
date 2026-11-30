@@ -1,0 +1,204 @@
+/* Reset e variáveis do tema noturno (PvZ) */
+:root {
+    --bg-noite-1: #0b1021;
+    --bg-noite-2: #151b36;
+    --bg-card: #172038;
+    --bg-card-hover: #1e2a4a;
+    --borda-card: #2c3c66;
+    --texto-principal: #f4f7fb;
+    --texto-secundario: #b8c4e0;
+    --verde-grama: #4caf50;
+    --verde-grama-escuro: #2e7d32;
+    --roxo-zumbi: #7e57c2;
+    --roxo-zumbi-escuro: #512da8;
+    --amarelo-sol: #ffd54f;
+    --laranja-alerta: #ff8a65;
+    --sombra-card: 0 10px 25px rgba(0, 0, 0, 0.45);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.tema-noite {
+    font-family: "Trebuchet MS", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(circle at top right, #1f2954 0%, var(--bg-noite-2) 45%, var(--bg-noite-1) 100%);
+    color: var(--texto-principal);
+    min-height: 100vh;
+    line-height: 1.5;
+    padding: 24px 16px 48px;
+}
+
+/* Container central */
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho e navegação */
+.cabecalho {
+    text-align: center;
+    margin-bottom: 36px;
+    padding: 24px 20px;
+    background: rgba(15, 22, 43, 0.82);
+    border: 1px solid var(--borda-card);
+    border-radius: 18px;
+    box-shadow: var(--sombra-card);
+    backdrop-filter: blur(6px);
+}
+
+.barra-navegacao {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.btn-pvz {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.14);
+    transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-pvz:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+}
+
+.btn-pvz:active {
+    transform: translateY(0);
+}
+
+.btn-voltar {
+    background: linear-gradient(180deg, #455a64, #263238);
+    border-bottom: 4px solid #172024;
+}
+
+.btn-planta {
+    background: linear-gradient(180deg, var(--verde-grama), var(--verde-grama-escuro));
+    border-bottom: 4px solid #1b5e20;
+}
+
+.btn-zumbi {
+    background: linear-gradient(180deg, var(--roxo-zumbi), var(--roxo-zumbi-escuro));
+    border-bottom: 4px solid #311b92;
+}
+
+.titulo-principal {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: var(--amarelo-sol);
+    text-shadow: 0 3px 12px rgba(255, 213, 79, 0.25);
+    margin-bottom: 8px;
+}
+
+.subtitulo-pagina {
+    color: var(--texto-secundario);
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+}
+
+/* Grade de conquistas */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+/* Card individual */
+.card-conquista {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(180deg, var(--bg-card) 0%, #12192d 100%);
+    border: 1px solid var(--borda-card);
+    border-radius: 16px;
+    padding: 20px 18px;
+    box-shadow: var(--sombra-card);
+    transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+
+.card-conquista:hover {
+    transform: translateY(-5px);
+    border-color: var(--amarelo-sol);
+    background: linear-gradient(180deg, var(--bg-card-hover) 0%, #16203a 100%);
+}
+
+/* Ícone/imagem da conquista */
+.card-conquista img {
+    width: 92px;
+    height: 92px;
+    object-fit: contain;
+    border-radius: 14px;
+    background: rgba(11, 16, 33, 0.75);
+    border: 2px solid rgba(255, 213, 79, 0.25);
+    padding: 8px;
+    margin-bottom: 14px;
+}
+
+.card-conquista h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.card-conquista p {
+    font-size: 0.92rem;
+    color: var(--texto-secundario);
+    margin-bottom: 16px;
+    flex-grow: 1;
+}
+
+.card-conquista strong {
+    color: var(--amarelo-sol);
+    font-weight: 700;
+}
+
+/* Badge/tag no rodapé do card */
+.resumo-tag {
+    display: inline-block;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #e8f5e9;
+    background: rgba(76, 175, 80, 0.16);
+    border: 1px solid rgba(76, 175, 80, 0.45);
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 480px) {
+    body.tema-noite {
+        padding: 14px 10px 36px;
+    }
+
+    .cabecalho {
+        padding: 18px 14px;
+        margin-bottom: 24px;
+    }
+
+    .btn-pvz {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}

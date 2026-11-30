@@ -1,0 +1,295 @@
+/* Reset e variáveis */
+:root {
+    --bg-fundo: #122118;
+    --bg-painel: #182b20;
+    --bg-card-dia: #1f3829;
+    --bg-card-dia-hover: #274734;
+    --bg-card-noite: #171d36;
+    --bg-card-noite-hover: #1f284a;
+    --borda-dia: #3c6e4c;
+    --borda-noite: #39498a;
+    --texto-principal: #f5f9f6;
+    --texto-secundario: #c2d4c8;
+    --verde-grama: #4caf50;
+    --verde-grama-escuro: #2e7d32;
+    --roxo-zumbi: #7e57c2;
+    --roxo-zumbi-escuro: #512da8;
+    --amarelo-sol: #ffd54f;
+    --dourado-stats: #ffb300;
+    --sombra: 0 10px 24px rgba(0, 0, 0, 0.38);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Trebuchet MS", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(180deg, #1b3626 0%, var(--bg-fundo) 55%, #0d1711 100%);
+    color: var(--texto-principal);
+    min-height: 100vh;
+    line-height: 1.5;
+    padding: 24px 16px 52px;
+}
+
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho e navegação */
+.cabecalho {
+    text-align: center;
+    background: rgba(20, 38, 28, 0.88);
+    border: 1px solid var(--borda-dia);
+    border-radius: 18px;
+    padding: 24px 20px;
+    margin-bottom: 32px;
+    box-shadow: var(--sombra);
+}
+
+.barra-navegacao {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.btn-pvz {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.14);
+    transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn-pvz:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+.btn-voltar {
+    background: linear-gradient(180deg, #455a64, #263238);
+    border-bottom: 4px solid #172024;
+}
+
+.btn-zumbi {
+    background: linear-gradient(180deg, var(--roxo-zumbi), var(--roxo-zumbi-escuro));
+    border-bottom: 4px solid #311b92;
+}
+
+.btn-stats {
+    background: linear-gradient(180deg, #fbc02d, #e65100);
+    border-bottom: 4px solid #bf360c;
+    color: #1a1a1a;
+}
+
+.titulo-principal {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 800;
+    color: #81c784;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+    margin-bottom: 14px;
+}
+
+.banner-gif {
+    display: block;
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    margin: 0 auto 18px;
+    border-radius: 16px;
+    border: 3px solid var(--amarelo-sol);
+    box-shadow: 0 6px 18px rgba(255, 213, 79, 0.25);
+    background: #0e1a13;
+}
+
+/* Atalhos rápidos de ambiente */
+.atalhos-ambiente {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.badge-ambiente {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.92rem;
+    padding: 8px 16px;
+    border-radius: 999px;
+    transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.badge-ambiente:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+
+.badge-dia {
+    background: rgba(255, 213, 79, 0.18);
+    color: var(--amarelo-sol);
+    border: 1px solid rgba(255, 213, 79, 0.55);
+}
+
+.badge-noite {
+    background: rgba(126, 87, 194, 0.22);
+    color: #d1c4e9;
+    border: 1px solid rgba(149, 117, 205, 0.55);
+}
+
+/* Seções de ambiente (Dia e Noite) */
+.secao-ambiente {
+    background: rgba(21, 39, 29, 0.72);
+    border: 1px solid var(--borda-dia);
+    border-radius: 20px;
+    padding: 24px 20px;
+    margin-bottom: 32px;
+    box-shadow: var(--sombra);
+}
+
+.bloco-noite {
+    background: linear-gradient(180deg, rgba(16, 22, 46, 0.9) 0%, rgba(10, 14, 30, 0.95) 100%);
+    border-color: var(--borda-noite);
+}
+
+.titulo-secao {
+    font-size: 1.5rem;
+    font-weight: 800;
+    padding-bottom: 12px;
+    margin-bottom: 22px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+}
+
+.secao-dia {
+    color: var(--amarelo-sol);
+}
+
+.secao-noite {
+    color: #90caf9;
+}
+
+/* Grade de plantas */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Card de planta */
+.card-planta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(180deg, var(--bg-card-dia) 0%, #16291e 100%);
+    border: 1px solid var(--borda-dia);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.card-planta:hover {
+    transform: translateY(-4px);
+    border-color: var(--amarelo-sol);
+    background: linear-gradient(180deg, var(--bg-card-dia-hover) 0%, #1b3325 100%);
+}
+
+/* Variante noturna do card */
+.card-noturno {
+    background: linear-gradient(180deg, var(--bg-card-noite) 0%, #101528 100%);
+    border-color: var(--borda-noite);
+}
+
+.card-noturno:hover {
+    border-color: #90caf9;
+    background: linear-gradient(180deg, var(--bg-card-noite-hover) 0%, #151c36 100%);
+}
+
+/* Topo estilo pacote de semente */
+.topo-semente {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.custo-sol {
+    background: rgba(255, 213, 79, 0.16);
+    color: var(--amarelo-sol);
+    border: 1px solid rgba(255, 213, 79, 0.5);
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.tipo-planta {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--texto-principal);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.card-planta img {
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 14px;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+.card-planta h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.card-planta p {
+    font-size: 0.9rem;
+    color: var(--texto-secundario);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    body {
+        padding: 14px 10px 36px;
+    }
+
+    .cabecalho,
+    .secao-ambiente {
+        padding: 18px 14px;
+    }
+
+    .btn-pvz {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
+}

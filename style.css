@@ -1,372 +1,191 @@
+/* Reset e variáveis */
 :root {
-    --verde-grama-1: #166e31;
-    --verde-grama-2: #1b7d39;
-    --verde-titulo: #9ae62e;
-    --amarelo-sol: #ffdf4d;
-    --amarelo-sol-borda: #b45309;
-    --madeira-clara: #8b5a2b;
-    --madeira-escura: #5c3614;
-    --madeira-borda: #361c06;
-    --semente-bg-1: #efe2c6;
-    --semente-bg-2: #cbb389;
-    --noite-bg-1: #141830;
-    --noite-bg-2: #1d2447;
-    --piscina-bg-1: #0b6982;
-    --piscina-bg-2: #1184a3;
-    --zumbi-card-1: #4b3b5c;
-    --zumbi-card-2: #2b1f38;
-    --pedra-card-1: #5a5e6b;
-    --pedra-card-2: #363942;
+    --grama-clara: #5cb85c;
+    --grama-media: #388e3c;
+    --grama-escura: #1b5e20;
+    --madeira-clara: #6d4c41;
+    --madeira-media: #4e342e;
+    --madeira-escura: #3e2723;
+    --borda-madeira: #8d6e63;
+    --texto-principal: #fffdf7;
+    --texto-secundario: #f3e5d8;
+    --amarelo-sol: #ffd54f;
+    --roxo-zumbi: #7e57c2;
+    --roxo-zumbi-escuro: #512da8;
+    --sombra-forte: 0 12px 28px rgba(0, 0, 0, 0.45);
 }
 
-/* 2. RESET, SCROLLBAR E CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-/* Barra de rolagem temática */
-::-webkit-scrollbar {
-    width: 12px;
-}
-::-webkit-scrollbar-track {
-    background: #1a2e05;
-}
-::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #9ae62e, #3a8c12);
-    border-radius: 6px;
-    border: 2px solid #1a2e05;
 }
 
 body {
-    font-family: 'Fredoka', 'Comic Sans MS', Arial, sans-serif;
-    /* Fundo Padrão: Tabuleiro Quintal Dia */
-    background-color: var(--verde-grama-1);
-    background-image: 
-        linear-gradient(45deg, var(--verde-grama-2) 25%, transparent 25%), 
-        linear-gradient(-45deg, var(--verde-grama-2) 25%, transparent 25%), 
-        linear-gradient(45deg, transparent 75%, var(--verde-grama-2) 75%), 
-        linear-gradient(-45deg, transparent 75%, var(--verde-grama-2) 75%);
-    background-size: 84px 84px;
-    background-position: 0 0, 0 42px, 42px -42px, -42px 0px;
-    color: #fff8e7;
+    font-family: "Trebuchet MS", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(180deg, #43a047 0%, #2e7d32 48%, #1b5e20 100%);
+    color: var(--texto-principal);
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    padding: 35px 15px;
-    overflow-x: hidden;
+    line-height: 1.6;
+    padding: 24px 16px 52px;
 }
 
-/* 3. CENÁRIOS ALTERNATIVOS (CLASSES NO <BODY>) */
-body.tema-noite {
-    background-color: var(--noite-bg-1);
-    background-image: 
-        radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.25), transparent 60%),
-        linear-gradient(45deg, var(--noite-bg-2) 25%, transparent 25%), 
-        linear-gradient(-45deg, var(--noite-bg-2) 25%, transparent 25%), 
-        linear-gradient(45deg, transparent 75%, var(--noite-bg-2) 75%), 
-        linear-gradient(-45deg, transparent 75%, var(--noite-bg-2) 75%);
-}
-
-body.tema-piscina {
-    background-color: var(--piscina-bg-1);
-    background-image: 
-        linear-gradient(45deg, var(--piscina-bg-2) 25%, transparent 25%), 
-        linear-gradient(-45deg, var(--piscina-bg-2) 25%, transparent 25%), 
-        linear-gradient(45deg, transparent 75%, var(--piscina-bg-2) 75%), 
-        linear-gradient(-45deg, transparent 75%, var(--piscina-bg-2) 75%);
-}
-
-/* 4. CONTAINERS E CABEÇALHO */
+/* Container com faixas sutis de gramado */
 .container-gramado {
-    max-width: 880px;
-    width: 100%;
-    text-align: center;
-    align-self: center;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 28px 22px;
+    border-radius: 22px;
+    background: repeating-linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.04) 0px,
+        rgba(255, 255, 255, 0.04) 48px,
+        rgba(0, 0, 0, 0.05) 48px,
+        rgba(0, 0, 0, 0.05) 96px
+    );
+    border: 3px solid rgba(255, 255, 255, 0.18);
+    box-shadow: var(--sombra-forte);
 }
 
-.container-principal {
-    max-width: 1180px;
-    width: 100%;
-    text-align: center;
-}
-
+/* Cabeçalho */
 .cabecalho {
-    margin-bottom: 35px;
-}
-
-.barra-navegacao {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 14px;
+    text-align: center;
     margin-bottom: 28px;
 }
 
 .titulo-principal {
-    font-size: 2.7rem;
-    color: var(--verde-titulo);
-    letter-spacing: 0.5px;
-    text-shadow: 
-        -3px -3px 0 #1a2e05,  
-         3px -3px 0 #1a2e05,
-        -3px  3px 0 #1a2e05,
-         3px  3px 0 #1a2e05,
-         0px  6px 10px rgba(0, 0, 0, 0.75);
-    margin-bottom: 12px;
-}
-
-.subtitulo-pagina {
-    font-size: 1.25rem;
+    font-size: clamp(1.75rem, 4.2vw, 2.6rem);
+    font-weight: 800;
     color: var(--amarelo-sol);
-    text-shadow: 2px 2px 0 #1f140a;
+    text-shadow: 0 3px 0 #2e3b16, 0 6px 16px rgba(0, 0, 0, 0.45);
+    margin-bottom: 18px;
 }
 
-@keyframes flutuarSuave {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-6px); }
-}
-
-.logo-pvz, .banner-gif {
+.logo-pvz {
+    display: block;
+    max-width: 340px;
     width: 100%;
-    max-width: 400px;
-    border-radius: 20px;
-    border: 6px solid var(--madeira-borda);
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
-    margin-top: 12px;
-    animation: flutuarSuave 3.5s ease-in-out infinite;
-}
-
-/* 5. PLACA DE MADEIRA (PÁGINA INICIAL) */
-.placa-madeira {
-    background: linear-gradient(180deg, var(--madeira-clara) 0%, var(--madeira-escura) 100%);
-    border: 7px solid var(--madeira-borda);
-    border-radius: 24px;
-    padding: 34px;
-    box-shadow: 
-        inset 0 3px 0 rgba(255, 255, 255, 0.2),
-        inset 0 -4px 12px rgba(0, 0, 0, 0.5),
-        0 14px 28px rgba(0, 0, 0, 0.65);
-}
-
-.introducao {
-    background-color: rgba(36, 18, 4, 0.62);
-    border: 3px solid #a6723e;
+    height: auto;
+    max-height: 160px;
+    object-fit: contain;
+    margin: 0 auto;
+    padding: 10px 16px;
     border-radius: 16px;
-    padding: 24px;
-    margin-bottom: 32px;
-    text-align: justify;
-    line-height: 1.7;
-    font-size: 1.1rem;
-    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.5);
+    background: rgba(255, 255, 255, 0.92);
+    border: 3px solid var(--amarelo-sol);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
 
-.introducao p { margin-bottom: 14px; }
-.introducao p:last-child { margin-bottom: 0; }
-.introducao strong { color: var(--amarelo-sol); }
+/* Painel principal estilo placa de madeira */
+.placa-madeira {
+    background: linear-gradient(180deg, var(--madeira-media) 0%, var(--madeira-escura) 100%);
+    border: 3px solid var(--borda-madeira);
+    border-radius: 18px;
+    padding: 28px 24px;
+    box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.12), var(--sombra-forte);
+}
+
+/* Texto introdutório */
+.introducao {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 2px dashed rgba(255, 224, 178, 0.28);
+}
+
+.introducao p {
+    font-size: 1rem;
+    color: var(--texto-secundario);
+}
+
+.introducao strong {
+    color: var(--amarelo-sol);
+    font-weight: 700;
+}
+
+/* Menu de navegação do almanaque */
+.menu-almanaque {
+    text-align: center;
+}
 
 .subtitulo {
-    font-size: 1.9rem;
-    color: var(--amarelo-sol);
-    text-shadow: 2px 3px 0 #2b1807;
-    margin-bottom: 22px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 18px;
 }
 
-/* 6. BOTÕES ESTILO ALMANAQUE E ATALHOS */
 .lista-botoes {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 16px;
+    gap: 14px;
 }
-
-.lista-botoes li { flex: 1 1 230px; }
 
 .btn-pvz {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     text-decoration: none;
-    font-size: 1.08rem;
-    font-weight: 700;
-    padding: 12px 22px;
-    border-radius: 14px;
-    border: 4px solid #1f140a;
     color: #ffffff;
-    text-shadow: 1px 2px 0 rgba(0, 0, 0, 0.75);
-    box-shadow: 
-        inset 0 2px 0 rgba(255, 255, 255, 0.35),
-        0 6px 0 #1f140a;
-    transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
-}
-
-.lista-botoes .btn-pvz {
-    display: block;
-    font-size: 1.18rem;
-    padding: 16px 22px;
+    font-weight: 800;
+    font-size: 1rem;
+    padding: 12px 22px;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease;
 }
 
 .btn-pvz:hover {
-    transform: translateY(-4px);
-    filter: brightness(1.12);
+    transform: translateY(-3px);
+    filter: brightness(1.08);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
 }
 
 .btn-pvz:active {
-    transform: translateY(3px);
-    box-shadow: 0 2px 0 #1f140a;
+    transform: translateY(0);
 }
 
-.btn-voltar { background: linear-gradient(180deg, #a86f38 0%, #6e441e 100%); }
-.btn-planta { background: linear-gradient(180deg, #65d42c 0%, #3a8c12 100%); }
-.btn-zumbi  { background: linear-gradient(180deg, #8b6bad 0%, #523b6b 100%); }
-.btn-stats  { background: linear-gradient(180deg, #f7c12b 0%, #c7860a 100%); }
-
-.atalhos-ambiente {
-    margin-top: 22px;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
+.btn-planta {
+    background: linear-gradient(180deg, #66bb6a, var(--grama-escuro));
+    border-bottom: 4px solid #124216;
 }
 
-.badge-ambiente {
-    text-decoration: none;
-    padding: 9px 20px;
-    border-radius: 999px;
-    font-weight: 700;
-    border: 3px solid #1f140a;
-    color: #fff;
-    box-shadow: 0 4px 0 #1f140a;
-    transition: transform 0.2s;
+.btn-zumbi {
+    background: linear-gradient(180deg, var(--roxo-zumbi), var(--roxo-zumbi-escuro));
+    border-bottom: 4px solid #311b92;
 }
 
-.badge-ambiente:hover { transform: scale(1.07); }
-.badge-dia     { background-color: #eab308; color: #1f140a; }
-.badge-noite   { background-color: #312e81; }
-.badge-piscina { background-color: #0284c7; }
-
-/* 7. SEÇÕES DE AMBIENTE (DIA / NOITE / PISCINA) */
-.secao-ambiente {
-    margin-bottom: 48px;
-    padding: 28px 24px;
-    border-radius: 24px;
-    background-color: rgba(15, 77, 34, 0.55);
-    border: 5px solid rgba(154, 230, 46, 0.4);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+.btn-stats {
+    background: linear-gradient(180deg, #fbc02d, #e65100);
+    border-bottom: 4px solid #bf360c;
+    color: #1a1a1a;
 }
 
-.bloco-noite {
-    background-color: rgba(15, 20, 48, 0.82);
-    border-color: #4f46e5;
-}
+/* Responsividade */
+@media (max-width: 560px) {
+    body {
+        padding: 14px 10px 36px;
+    }
 
-.bloco-piscina {
-    background-color: rgba(10, 88, 110, 0.65);
-    border-color: #38bdf8;
-}
+    .container-gramado {
+        padding: 18px 12px;
+    }
 
-.titulo-secao {
-    font-size: 2rem;
-    margin-bottom: 28px;
-    padding: 10px 28px;
-    display: inline-block;
-    border-radius: 16px;
-    border: 4px solid #1f140a;
-    box-shadow: 0 5px 0 #1f140a;
-    text-shadow: 2px 2px 0 #000;
-}
+    .placa-madeira {
+        padding: 20px 16px;
+    }
 
-.secao-dia     { background: linear-gradient(180deg, #facc15 0%, #ca8a04 100%); color: #fff; }
-.secao-noite   { background: linear-gradient(180deg, #4338ca 0%, #1e1b4b 100%); color: #c7d2fe; }
-.secao-piscina { background: linear-gradient(180deg, #0ea5e9 0%, #0369a1 100%); color: #e0f2fe; }
+    .lista-botoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
 
-/* 8. GRID UNIVERSAL DE CARDS */
-.grid-cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
-    gap: 24px;
-}
-
-/* 9. CARDS DE PLANTAS (PACOTE DE SEMENTES) */
-.card-planta {
-    background: linear-gradient(180deg, var(--semente-bg-1) 0%, var(--semente-bg-2) 100%);
-    color: #2b1807;
-    border: 5px solid #4a2e15;
-    border-radius: 18px;
-    padding: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    box-shadow: 
-        inset 0 2px 0 rgba(255, 255, 255, 0.6),
-        0 8px 18px rgba(0, 0, 0, 0.55);
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.card-planta:hover {
-    transform: translateY(-7px) scale(1.01);
-    border-color: var(--amarelo-sol);
-    box-shadow: 0 14px 26px rgba(255, 223, 77, 0.4);
-}
-
-.card-noturno {
-    background: linear-gradient(180deg, #c7d2fe 0%, #94a3b8 100%);
-    border-color: #1e1b4b;
-}
-
-.topo-semente, .topo-zumbi {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 12px;
-    font-weight: 700;
-    font-size: 0.85rem;
-}
-
-.custo-sol {
-    background-color: #fff3b0;
-    color: #78350f;
-    padding: 4px 10px;
-    border-radius: 8px;
-    border: 2px solid var(--amarelo-sol-borda);
-    box-shadow: 0 2px 0 var(--amarelo-sol-borda);
-}
-
-.tipo-planta {
-    background-color: #3a8c12;
-    color: #fff;
-    padding: 4px 10px;
-    border-radius: 8px;
-}
-
-.card-noturno .tipo-planta { background-color: #3730a3; }
-
-.card-planta img {
-    width: 118px;
-    height: 118px;
-    object-fit: contain;
-    background: radial-gradient(circle, #28a745 0%, #166e31 100%);
-    border: 4px solid #3d220a;
-    border-radius: 14px;
-    padding: 6px;
-    margin-bottom: 12px;
-}
-
-.card-noturno img {
-    background: radial-gradient(circle, #312e81 0%, #141830 100%);
-}
-
-.card-planta h3 {
-    font-size: 1.38rem;
-    color: #2b1807;
-    margin-bottom: 8px;
-}
-
-.card-planta p {
-    font-size: 0.96rem;
-    line-height: 1.55;
-    color: #3d220a;
-    text-align: justify;
+    .btn-pvz {
+        width: 100%;
+    }
 }
