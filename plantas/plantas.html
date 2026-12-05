@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almanaque de Plantas | Plants vs. Zombies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../plantas/style.css">
+</head>
+<body>
+
+    <div class="container-principal">
+        <header class="cabecalho">
+            <nav class="barra-navegacao">
+                <a href="index.html" class="btn-pvz btn-voltar">🏠 Início</a>
+                <a href="Página zombies.html" class="btn-pvz btn-zumbi">🧟 Zumbis</a>
+                <a href="Página estatísticas.html" class="btn-pvz btn-stats">🏆 Conquistas</a>
+            </nav>
+
+            <h1 class="titulo-principal">Plantas — Modo Aventura 🌱</h1>
+            <img class="banner-gif" src="https://media.tenor.com/h0nK1Jz0iuMAAAAM/pvz-girasol.gif" alt="Girassol cantando">
+
+            <!-- Atalhos rápidos de ambiente -->
+            <div class="atalhos-ambiente">
+                <a href="#fase-dia" class="badge-ambiente badge-dia">☀️ Fase Dia</a>
+                <a href="#fase-noite" class="badge-ambiente badge-noite">🌙 Fase Noite</a>
+            </div>
+        </header>
+
+        <!-- SEÇÃO DIA -->
+        <section id="fase-dia" class="secao-ambiente">
+            <h2 class="titulo-secao secao-dia">Dia ☀️</h2>
+
+            <div class="grid-cards">
+                <!-- Disparervilha -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 100</span>
+                        <span class="tipo-planta">Ataque</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkPmB5B1SWfP0ApO11obbmg-bnQuqRKDPaYHRxZu8D4A&s=10" alt="Disparervilha">
+                    <h3>Disparervilha 🟢</h3>
+                    <p>Uma das primeiras plantas do jogo. Dispara ervilhas contra os zumbis na fileira, sendo a base da defesa no começo das fases.</p>
+                </article>
+
+                <!-- Girassol -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 50</span>
+                        <span class="tipo-planta">Produção</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSxj9a-6aVChDrxKHk_Ph4MaYhpS1o_Kc0cyRw8GADcA&s" alt="Girassol">
+                    <h3>Girassol 🌻</h3>
+                    <p>Essencial para a economia do jardim. Não ataca, mas gera sóis extras continuamente para você plantar defesas mais fortes.</p>
+                </article>
+
+                <!-- Bomba-Cereja -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 150</span>
+                        <span class="tipo-planta">Explosiva</span>
+                    </div>
+                    <img src="https://static.wikia.nocookie.net/plants-vs-zombies/images/0/0d/Cherry_Bomb1.png/revision/latest/thumbnail/width/360/height/450?cb=20241117134211&path-prefix=pt-br" alt="Bomba-Cereja">
+                    <h3>Bomba-Cereja 🍒</h3>
+                    <p>Explode segundos após ser plantada, causando dano massivo em área e eliminando grupos inteiros de zumbis próximos.</p>
+                </article>
+
+                <!-- Noz-Parede -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 50</span>
+                        <span class="tipo-planta">Defesa</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZUjuSEVoTBNFFCm6nuQ6-DHw2bNNJ2cWCDnI5puzymQ&s=10" alt="Noz-Parede">
+                    <h3>Noz-Parede 🛡️</h3>
+                    <p>Funciona como uma barreira de alta resistência que segura o avanço dos zumbis enquanto as plantas de trás atacam.</p>
+                </article>
+
+                <!-- Batata-Mina -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 25</span>
+                        <span class="tipo-planta">Armadilha</span>
+                    </div>
+                    <img src="https://static.wikia.nocookie.net/plants-vs-zombies/images/d/d0/Batatamina.png/revision/latest/thumbnail/width/360/height/450?cb=20241217143208&path-prefix=pt-br" alt="Batata-Mina">
+                    <h3>Batata-Mina 🥔</h3>
+                    <p>Fica enterrada até armar. Quando um zumbi pisa nela, explode instantaneamente. Ótima para economizar sóis no início da fase.</p>
+                </article>
+
+                <!-- Disparervilha de Gelo -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 175</span>
+                        <span class="tipo-planta">Controle</span>
+                    </div>
+                    <img src="https://static.wikia.nocookie.net/plants-vs-zombies/images/5/52/Gelervilha.png/revision/latest/thumbnail/width/360/height/450?cb=20241217143326&path-prefix=pt-br" alt="Disparervilha de Gelo">
+                    <h3>Disparervilha de Gelo ❄️</h3>
+                    <p>Dispara ervilhas congelantes que causam dano e reduzem pela metade a velocidade dos zumbis, dando mais tempo para sua defesa.</p>
+                </article>
+
+                <!-- Planta-Carnívora -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 150</span>
+                        <span class="tipo-planta">Corpo a Corpo</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLp2LGQ8LpY2PCsI194KR0s9ngYIVS-2yQy6dw3tMKwg&s=10" alt="Planta-Carnívora">
+                    <h3>Planta-Carnívora 🟣</h3>
+                    <p>Engole zumbis inteiros com uma mordida, mas fica vulnerável enquanto mastiga. Ideal protegida atrás de uma Noz-Parede.</p>
+                </article>
+
+                <!-- Duplervilha -->
+                <article class="card-planta">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 200</span>
+                        <span class="tipo-planta">Ataque Duplo</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf7IHMm3eUo6WboGPWwNhzAkvSOh8Ju1zG11g4iezw2g&s" alt="Duplervilha">
+                    <h3>Duplervilha 🟢🟢</h3>
+                    <p>Versão aprimorada da Disparervilha que lança duas ervilhas por disparo, dobrando o poder de fogo na fileira.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SEÇÃO NOITE -->
+        <section id="fase-noite" class="secao-ambiente bloco-noite">
+            <h2 class="titulo-secao secao-noite">Noite 🌙</h2>
+
+            <div class="grid-cards">
+                <!-- Soprogumelo -->
+                <article class="card-planta card-noturno">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 0</span>
+                        <span class="tipo-planta">Noturna</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLGc85L-94YrPg4NLUSUKVkhAZpTNeQRyfqc7UaXjgvg&s" alt="Soprogumelo">
+                    <h3>Soprogumelo 🍄</h3>
+                    <p>Custa zero sóis! Atira esporos de curto alcance e é indispensável para segurar as primeiras ondas nas fases noturnas.</p>
+                </article>
+
+                <!-- Cogumelo-Solar -->
+                <article class="card-planta card-noturno">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 25</span>
+                        <span class="tipo-planta">Produção</span>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThYV5lqhFvEifQxbrirX-tFjR5lVtzZ1NplobHMj2qDQ&s=10" alt="Cogumelo-Solar">
+                    <h3>Cogumelo-Solar ☀️</h3>
+                    <p>Começa gerando sóis pequenos, mas cresce após alguns segundos e passa a produzir sóis normais gastando apenas 25 de energia.</p>
+                </article>
+
+                <!-- Gás-gumelo -->
+                <article class="card-planta card-noturno">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 75</span>
+                        <span class="tipo-planta">Perfuração</span>
+                    </div>
+                    <img src="https://static.wikia.nocookie.net/plantsvszombies/images/8/89/Fume-shroom1.png/revision/latest/thumbnail/width/360/height/360?cb=20090521220200" alt="Gás-gumelo">
+                    <h3>Gás-gumelo 💨</h3>
+                    <p>Libera uma nuvem de gás que atravessa portas de tela e atinge todos os zumbis agrupados dentro do seu alcance.</p>
+                </article>
+
+                <!-- Destruidor de Túmulos (Completado) -->
+                <article class="card-planta card-noturno">
+                    <div class="topo-semente">
+                        <span class="custo-sol">☀️ 75</span>
+                        <span class="tipo-planta">Especial</span>
+                    </div>
+                    <img src="https://nocookie.net" alt="Destruidor de Túmulos">
+                    <h3>Destruidor de Túmulos 🪦</h3>
+                    <p>Plantado diretamente sobre lápides noturnas para devorá-las, liberando espaço no gramado e impedindo que zumbis surjam delas.</p>
+                </article>
+            </div>

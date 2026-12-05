@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enciclopédia Plants vs. Zombies</title>
+    <!-- Fonte estilo cartoon/jogo do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Se você tiver um arquivo style.css separado, mantenha a linha abaixo -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Estilo básico embutido para garantir que a página apareça estilizada -->
+    <style>
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: #4caf50; /* Verde gramado */
+            background-image: radial-gradient(#66bb6a 15%, transparent 16%), radial-gradient(#43a047 15%, transparent 16%);
+            background-size: 60px 60px;
+            background-position: 0 0, 30px 30px;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container-gramado {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .cabecalho {
+            margin-bottom: 20px;
+        }
+
+        .titulo-principal {
+            color: #ffeb3b;
+            text-shadow: 3px 3px 0px #2e7d32, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+            font-size: 2.5rem;
+        }
+
+        .logo-pvz {
+            max-width: 250px;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+        }
+
+        .placa-madeira {
+            background-color: #8d6e63;
+            border: 8px solid #5d4037;
+            border-radius: 20px;
+            padding: 30px;
+            color: #fff8e1;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            text-align: left;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        .menu-almanaque {
+            margin-top: 30px;
+            text-align: center;
+            background-color: #6d4c41;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .subtitulo {
+            color: #ffd54f;
+            margin-top: 0;
+        }
+
+        .lista-botoes {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .btn-pvz {
+            display: inline-block;
+            width: 260px;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            border-radius: 12px;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+            box-shadow: 0 5px 0 rgba(0,0,0,0.3);
+            transition: transform 0.1s;
+        }
+
+        .btn-pvz:hover {
+            transform: scale(1.05);
+        }
+
+        .btn-planta { background-color: #43a047; border: 3px solid #1b5e20; }
+        .btn-zumbi  { background-color: #7e57c2; border: 3px solid #4527a0; }
+        .btn-stats  { background-color: #fb8c00; border: 3px solid #e65100; }
+    </style>
+</head>
+<body>
+
+    <div class="container-gramado">
+        <header class="cabecalho">
+            <h1 class="titulo-principal">Bem-vindo ao mundo de Plants vs. Zombies!</h1>
+            <!-- Adicionei um onerror caso o link do Google falhe -->
+            <img class="logo-pvz" 
+                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5ZwM1ZI0lUXGFJZHwjTXow-efJJ6K8w2bWXE9bUaLBQ&s" 
+                 alt="Logo Plants vs. Zombies"
+                 onerror="this.style.display='none'">
+        </header>
+
+        <main class="placa-madeira">
+            <section class="introducao">
+                <p>
+                    <strong>Plants vs. Zombies</strong> é um jogo de estratégia e defesa desenvolvido pela PopCap Games. Nele, o jogador precisa proteger sua casa de uma invasão de zumbis usando diferentes tipos de plantas.
+                </p>
+                <p>
+                    Durante as fases, o jogador coleta <strong>sóis</strong> ☀️, que servem como recurso para plantar. Cada planta possui uma função, como atacar zumbis, gerar mais sóis ou proteger outras plantas. Os zumbis também possuem habilidades diferentes, tornando as fases cada vez mais desafiadoras.
+                </p>
+                <p>
+                    A aventura passa por vários ambientes, como o <strong>quintal durante o dia, a noite, a piscina e o telhado</strong>. No final, o jogador enfrenta o <strong>Dr. Zumboss</strong>, o principal vilão.
+                </p>
+                <p>
+                    Em resumo, Plants vs. Zombies 1 combina estratégia, ação e humor, exigindo que o jogador escolha bem suas plantas e organize sua defesa para impedir que os zumbis cheguem à casa.
+                </p>
+            </section>
+
+            <section class="menu-almanaque">
+                <h2 class="subtitulo">Informações do Game 🎮</h2>
+                <nav>
+                    <ol class="lista-botoes">
+                        <li>
+                            <!-- Verifique se o caminho das pastas corresponde ao seu projeto -->
+                            <a href="plantas/plantas.html" class="btn-pvz btn-planta">
+                                🌻 Página das Plantas
+                            </a>
+                        </li>
+                        <li>
+                            <a href="zombies/zombies.html" class="btn-pvz btn-zumbi">
+                                🧟 Página dos Zumbis
+                            </a>
+                        </li>
+                        <li>
+                            <!-- Removido o acento de "estatisticas.html" para evitar erros -->
+                            <a href="estatistica/estatisticas.html" class="btn-pvz btn-stats">
+                                📊 Estatísticas do Jogo
+                            </a>
+                        </li>
+                    </ol>
+                </nav>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
